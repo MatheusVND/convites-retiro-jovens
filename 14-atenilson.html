@@ -1,0 +1,33 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Convite especial para Atenilson</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Montserrat,Arial,sans-serif;min-height:100vh;display:grid;place-items:center;padding:18px;background:#dceaff;color:#102a5c}
+.card{width:min(430px,100%);text-align:center}
+.env{cursor:pointer;border:0;width:100%;padding:42px 22px 34px;border-radius:22px;background:linear-gradient(145deg,#102a5c,#2d5da8);color:white;box-shadow:0 24px 60px #0003;position:relative;overflow:hidden}
+.env:before{content:"";position:absolute;inset:0;background:linear-gradient(160deg,#ffffff38,transparent 45%)}
+.small{letter-spacing:.22em;text-transform:uppercase;font-size:12px;opacity:.92;position:relative}
+.name{font-family:"Great Vibes",cursive;font-size:clamp(52px,15vw,78px);line-height:1.05;margin:8px 0;position:relative;text-shadow:0 2px 14px #0004}
+.bow{font-size:34px;position:relative}.tap{position:relative;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin-top:14px}
+.invite{display:none;background:#fffdf8;border-radius:22px;padding:30px 24px;box-shadow:0 24px 60px #0002;animation:up .7s ease both}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+h1{font-family:"Great Vibes",cursive;font-size:54px;margin:4px 0;color:#173f7d}
+.role{font-weight:700;color:#173f7d}.date{font-size:20px;font-weight:800;margin:20px 0 6px}
+.btns{display:grid;gap:12px;margin-top:24px}button.act{border:0;border-radius:999px;padding:16px;font:800 16px Montserrat;cursor:pointer;min-height:54px}
+.yes{background:#173f7d;color:white}.no{background:#eee;color:#444}
+#msg{font-weight:700;min-height:24px}small{color:#777}
+</style></head><body><main class="card">
+<button class="env" id="env" aria-label="Abrir convite de Atenilson"><div class="bow">🎀</div><div class="small">Convite especial para</div><div class="name">Atenilson</div><div class="tap">Toque aqui</div></button>
+<section class="invite" id="invite"><div class="small" style="color:#173f7d">1º Retiro para Jovens</div>
+<p>Paróquia Nossa Senhora do Desterro</p><h1>Atenilson</h1><p class="role">Suporte logístico – cidade/chácara</p>
+<p>Você foi convidado(a) para ajudar na equipe de apoio do nosso retiro.</p>
+<div class="date">Sábado, 16 de janeiro de 2027</div>
+<p>Começamos na paróquia, com a <b>Santa Missa às 8h</b> (término previsto por volta das 9h30). Depois, seguimos para a <b>Chácara da Dona Vera</b>, onde teremos acolhida e orientações iniciais.</p>
+<div class="btns"><button class="act yes" onclick="answer(true)">Confirmo presença</button><button class="act no" onclick="answer(false)">Não consigo dessa vez</button></div>
+<p id="msg"></p><p><small>Com gratidão,<br>Equipe de Coordenação</small></p></section></main>
+<script>
+const NAME="Atenilson";
+let ctx;function tone(){try{ctx=ctx||new (AudioContext||webkitAudioContext)();const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=880;g.gain.setValueAtTime(.08,ctx.currentTime);g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+.5);o.connect(g).connect(ctx.destination);o.start();o.stop(ctx.currentTime+.5)}catch(e){}}
+document.getElementById('env').onclick=()=>{tone();document.getElementById('env').style.display='none';document.getElementById('invite').style.display='block'};
+function answer(ok){tone();document.getElementById('msg').textContent=ok?('Obrigado, '+NAME+'! Sua confirmação foi anotada nesta tela. Por favor, responda também no WhatsApp para a coordenação registrar. 🙏'):('Obrigado por avisar, '+NAME+'. Por favor, responda também no WhatsApp para a coordenação registrar. 🙏')}
+</script></body></html>
