@@ -2,21 +2,32 @@
 <title>Convite especial para Iuliane</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:"Cormorant Garamond",Georgia,serif;min-height:100vh;display:grid;place-items:center;padding:20px 16px;background:radial-gradient(circle at 12% 8%,#ffffffd9,transparent 34%),radial-gradient(circle at 88% 92%,#ffffffb3,transparent 38%),#ffe4ec;color:#6d2440;overflow-x:hidden}
-.card{width:min(440px,100%);text-align:center}
-.env{cursor:pointer;border:0;width:100%;padding:54px 24px 46px;border-radius:10px;background:linear-gradient(145deg,#a83a5e,#e58bab);color:#fff8ec;box-shadow:0 28px 65px #0004,inset 0 0 0 1px #d9b878,inset 0 0 0 8px #ffffff14,inset 0 0 0 9px #d9b87888;position:relative;overflow:hidden;transition:transform .25s ease}
-.env:active{transform:scale(.985)}
-.env:before{content:"";position:absolute;left:0;right:0;top:0;height:48%;background:linear-gradient(180deg,#ffffff2e,transparent);clip-path:polygon(0 0,100% 0,50% 100%)}
-.env:after{content:"❦";position:absolute;left:0;right:0;bottom:14px;font-size:18px;color:#e7c98c}
-.corner{position:absolute;font-size:26px;color:#e7c98c;opacity:.9;line-height:1}
-.c1{top:12px;left:14px}.c2{top:12px;right:14px;transform:scaleX(-1)}.c3{bottom:12px;left:14px;transform:scaleY(-1)}.c4{bottom:12px;right:14px;transform:scale(-1)}
-.seal{width:64px;height:64px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;font-size:28px;background:radial-gradient(circle at 35% 30%,#f3d99b,#b98a3e 70%);box-shadow:0 6px 18px #0005,inset 0 0 0 2px #ffffff66;position:relative}
-.small{font-family:Montserrat,Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;font-size:11px;opacity:.95;position:relative}
-.name{font-family:"Great Vibes",cursive;font-size:clamp(56px,16vw,82px);line-height:1.08;margin:10px 0 4px;position:relative;text-shadow:0 2px 16px #0005;color:#fffdf6}
-.rule{width:120px;height:1px;background:linear-gradient(90deg,transparent,#e7c98c,transparent);margin:14px auto;position:relative}
-.tap{position:relative;font-family:Montserrat,Arial,sans-serif;font-weight:600;letter-spacing:.28em;text-transform:uppercase;font-size:12px}
-.invite{display:none;background:linear-gradient(180deg,#fffefa,#fdf6e9);border:1px solid #d9b878;border-radius:10px;padding:38px 26px 32px;box-shadow:0 28px 65px #0003,inset 0 0 0 7px #fffdf8,inset 0 0 0 8px #e3cf9f;animation:up .8s ease both;position:relative}
-@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+*{box-sizing:border-box}body{margin:0;font-family:"Cormorant Garamond",Georgia,serif;min-height:100vh;display:grid;place-items:center;padding:18px 14px;background:radial-gradient(circle at 15% 10%,#ffffffd9,transparent 36%),radial-gradient(circle at 85% 90%,#ffffffb3,transparent 40%),#ffe4ec;color:#6d2440;overflow-x:hidden}
+.card{width:min(460px,100%);text-align:center}
+.scene{position:relative;height:560px;perspective:1200px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.letter{position:absolute;left:5%;right:5%;top:86px;height:330px;background:linear-gradient(180deg,#fffefa,#fdf6e9);border:1px solid #d9b878;border-radius:8px;box-shadow:0 14px 34px #0003,inset 0 0 0 6px #fffdf8,inset 0 0 0 7px #e3cf9f;z-index:1;padding:30px 18px;transition:transform 1.1s cubic-bezier(.2,.8,.25,1) .55s}
+.letter .k{font-family:Montserrat,Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:10px;color:#a83a5e}
+.letter .n{font-family:"Great Vibes",cursive;font-size:54px;line-height:1.15;color:#a83a5e}
+.letter .d{font-family:Montserrat,Arial,sans-serif;letter-spacing:.34em;font-size:12px;color:#8a6d35;margin-top:6px}
+.envbody{position:absolute;left:0;right:0;bottom:66px;height:300px;background:linear-gradient(145deg,#a83a5e,#e58bab);border-radius:10px;box-shadow:0 30px 60px #0004,inset 0 0 0 1px #d9b878,inset 0 0 0 8px #ffffff14,inset 0 0 0 9px #d9b87888;z-index:2;overflow:hidden}
+.envbody:before,.envbody:after{content:"";position:absolute;top:0;bottom:0;width:55%;background:linear-gradient(90deg,#ffffff22,transparent)}
+.envbody:before{left:0;clip-path:polygon(0 0,100% 50%,0 100%)}
+.envbody:after{right:0;transform:scaleX(-1);clip-path:polygon(0 0,100% 50%,0 100%)}
+.flap{position:absolute;left:0;right:0;bottom:366px;height:170px;background:linear-gradient(145deg,#a83a5e,#e58bab);clip-path:polygon(0 0,100% 0,50% 100%);z-index:3;transform-origin:top center;transition:transform .9s cubic-bezier(.2,.8,.25,1),z-index 0s .45s;filter:brightness(1.08);box-shadow:0 10px 24px #0003}
+.seal{position:absolute;left:50%;bottom:318px;transform:translateX(-50%);width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font-size:34px;background:radial-gradient(circle at 35% 30%,#f6e0a6,#b98a3e 72%);box-shadow:0 8px 22px #0005,inset 0 0 0 2px #ffffff66;z-index:4;transition:opacity .4s,transform .4s}
+.front{position:absolute;left:0;right:0;bottom:112px;z-index:5;color:#fff8ec;pointer-events:none;transition:opacity .4s}
+.front .s{font-family:Montserrat,Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;font-size:11px}
+.front .nm{font-family:"Great Vibes",cursive;font-size:clamp(52px,15vw,76px);line-height:1.1;text-shadow:0 2px 16px #0005;color:#fffdf6}
+.front .t{font-family:Montserrat,Arial,sans-serif;font-weight:600;letter-spacing:.3em;text-transform:uppercase;font-size:12px;margin-top:8px;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.65}50%{opacity:1}}
+.corner{position:absolute;font-size:24px;color:#e7c98c;z-index:5;line-height:1}
+.c1{left:14px;bottom:338px}.c2{right:14px;bottom:338px;transform:scaleX(-1)}.c3{left:14px;bottom:80px;transform:scaleY(-1)}.c4{right:14px;bottom:80px;transform:scale(-1)}
+.open .flap{transform:rotateX(180deg);z-index:0}
+.open .seal{opacity:0;transform:translateX(-50%) scale(.6)}
+.open .front{opacity:0}
+.open .letter{transform:translateY(-150px)}
+.invite{display:none;background:linear-gradient(180deg,#fffefa,#fdf6e9);border:1px solid #d9b878;border-radius:10px;padding:38px 26px 32px;box-shadow:0 28px 65px #0003,inset 0 0 0 7px #fffdf8,inset 0 0 0 8px #e3cf9f;animation:up .8s ease both}
+@keyframes up{from{opacity:0;transform:translateY(26px) scale(.98)}to{opacity:1;transform:none}}
 .kicker{font-family:Montserrat,Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;font-size:11px;color:#a83a5e}
 h1{font-family:"Great Vibes",cursive;font-weight:400;font-size:58px;line-height:1.1;margin:6px 0 2px;color:#a83a5e}
 .role{font-size:20px;font-style:italic;color:#a83a5e;margin:4px 0}
@@ -30,7 +41,12 @@ p{font-size:20px;line-height:1.45;margin:12px 0}
 .yes{border:1px solid #a83a5e;background:#a83a5e;color:#fff8ec}.no{background:transparent;color:#6b5a3e;border:1px solid #c9b489}
 #msg{font-size:19px;font-style:italic;min-height:26px}small{font-size:17px;color:#7a6a4d;font-style:italic}
 </style></head><body><main class="card">
-<button class="env" id="env" aria-label="Abrir convite de Iuliane"><span class="corner c1">❦</span><span class="corner c2">❦</span><span class="corner c3">❦</span><span class="corner c4">❦</span><div class="seal">🎀</div><div class="small">Convite especial para</div><div class="name">Iuliane</div><div class="rule"></div><div class="tap">Toque aqui</div></button>
+<div class="scene" id="scene" role="button" aria-label="Abrir convite de Iuliane" tabindex="0">
+<div class="letter"><div class="k">1º Retiro para Jovens</div><div class="n">Iuliane</div><div class="d">16 · 01 · 2027</div></div>
+<div class="envbody"></div><div class="flap"></div><div class="seal">🎀</div>
+<span class="corner c1">❦</span><span class="corner c2">❦</span><span class="corner c3">❦</span><span class="corner c4">❦</span>
+<div class="front"><div class="s">Convite especial para</div><div class="nm">Iuliane</div><div class="t">Toque aqui</div></div>
+</div>
 <section class="invite" id="invite"><div class="kicker">1º Retiro para Jovens</div>
 <p style="margin:6px 0 0">Paróquia Nossa Senhora do Desterro</p><div class="divider">— ◆ —</div><h1>Iuliane</h1><p class="role">Cozinha – cidade (líder)</p>
 <p>Com alegria, convidamos você para ajudar na equipe de apoio do nosso retiro.</p>
@@ -42,7 +58,10 @@ p{font-size:20px;line-height:1.45;margin:12px 0}
 const NAME="Iuliane";
 let ctx;function plim(f,t){const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.09,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+.8);o.connect(g).connect(ctx.destination);o.start(t);o.stop(t+.85)}
 function tone(){try{ctx=ctx||new (AudioContext||webkitAudioContext)();const t=ctx.currentTime;[1046.5,1318.5,1568,2093].forEach((f,i)=>plim(f,t+i*.14))}catch(e){}}
-function sparkles(){for(let i=0;i<28;i++){const s=document.createElement('span');s.textContent=['✦','✧','❦'][i%3];s.style.cssText='position:fixed;left:'+(45+Math.random()*10)+'vw;top:42vh;color:#b98a3e;font-size:'+(10+Math.random()*16)+'px;pointer-events:none;z-index:9;transition:all 1.2s ease-out';document.body.appendChild(s);requestAnimationFrame(()=>{s.style.transform='translate('+((Math.random()-.5)*330)+'px,'+((Math.random()-.7)*330)+'px) rotate(160deg)';s.style.opacity='0'});setTimeout(()=>s.remove(),1300)}}
-document.getElementById('env').onclick=()=>{tone();sparkles();document.getElementById('env').style.display='none';document.getElementById('invite').style.display='block'};
+function sparkles(){for(let i=0;i<30;i++){const s=document.createElement('span');s.textContent=['✦','✧','❦'][i%3];s.style.cssText='position:fixed;left:'+(45+Math.random()*10)+'vw;top:40vh;color:#b98a3e;font-size:'+(10+Math.random()*16)+'px;pointer-events:none;z-index:9;transition:all 1.3s ease-out';document.body.appendChild(s);requestAnimationFrame(()=>{s.style.transform='translate('+((Math.random()-.5)*340)+'px,'+((Math.random()-.7)*340)+'px) rotate(160deg)';s.style.opacity='0'});setTimeout(()=>s.remove(),1400)}}
+let opened=false;
+function openInvite(){if(opened)return;opened=true;tone();sparkles();const sc=document.getElementById('scene');sc.classList.add('open');setTimeout(()=>{sc.style.display='none';document.getElementById('invite').style.display='block';window.scrollTo({top:0,behavior:'smooth'})},1850)}
+document.getElementById('scene').addEventListener('click',openInvite);
+document.getElementById('scene').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')openInvite()});
 function answer(ok){tone();document.getElementById('msg').textContent=ok?('Obrigado, '+NAME+'! Por favor, responda também no WhatsApp para a coordenação registrar sua confirmação. 🙏'):('Obrigado por avisar, '+NAME+'. Por favor, responda também no WhatsApp para a coordenação registrar. 🙏')}
 </script></body></html>
